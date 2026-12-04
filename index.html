@@ -1,0 +1,156 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>pet the cat · 在线撸猫说明 | PawPlay</title>
+<meta name="description" content="pet the cat：在浏览器里按住流浪猫、添食、逗球，赢得信任后给它戴上项圈。另有 10 款免费猫主题小游戏，无需下载注册，手机可玩。">
+<link rel="icon" type="image/png" href="favicon.png">
+<style>
+  :root {
+    --ivory: #FBF6EC;
+    --card: #FFFDF8;
+    --plum: #48243A;
+    --purple: #8055B0;
+    --ink: #3B2833;
+    --muted: #6E5B66;
+    --line: #E7DCCB;
+  }
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; }
+  body {
+    margin: 0;
+    background: var(--ivory);
+    color: var(--ink);
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
+    font-size: 16px;
+    line-height: 1.75;
+    overflow-wrap: anywhere;
+  }
+  main { width: 100%; max-width: 760px; margin: 0 auto; padding: 28px 20px 56px; }
+  .hero { padding: 8px 0 26px; border-bottom: 1px solid var(--line); }
+  .eyebrow { margin: 0 0 10px; font-size: 13px; letter-spacing: .08em; color: var(--purple); font-weight: 700; }
+  h1 { margin: 0 0 14px; color: var(--plum); font-size: clamp(26px, 7vw, 38px); line-height: 1.3; letter-spacing: -.01em; }
+  h1 span { display: block; font-size: .62em; font-weight: 600; margin-top: 4px; }
+  .lead { margin: 0 0 12px; font-size: 1.06rem; color: var(--ink); }
+  .facts { margin: 0; font-size: 14px; color: var(--muted); }
+  section { padding: 26px 0; border-bottom: 1px solid var(--line); }
+  h2 { margin: 0 0 14px; color: var(--plum); font-size: 1.35rem; line-height: 1.4; }
+  p { margin: 0 0 12px; }
+  ol.steps { margin: 0; padding-left: 1.4em; }
+  ol.steps li { margin-bottom: 10px; }
+  .note { font-size: 14px; color: var(--muted); margin: 0 0 14px; }
+  ol.games { list-style: none; margin: 0; padding: 0; counter-reset: g; }
+  ol.games li {
+    counter-increment: g;
+    position: relative;
+    padding: 12px 0 12px 34px;
+    border-bottom: 1px dashed var(--line);
+  }
+  ol.games li:last-child { border-bottom: 0; }
+  ol.games li::before {
+    content: counter(g) ".";
+    position: absolute;
+    left: 0;
+    top: 12px;
+    color: var(--purple);
+    font-weight: 700;
+    font-variant-numeric: tabular-nums;
+  }
+  ol.games strong { display: block; color: var(--plum); font-weight: 700; }
+  ol.games span { display: block; color: var(--muted); font-size: .94rem; }
+  .support { display: grid; gap: 10px; }
+  .support div { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 12px 14px; }
+  .support b { color: var(--purple); }
+  details { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 0 14px; margin-bottom: 10px; }
+  details summary { cursor: pointer; font-weight: 700; color: var(--plum); min-height: 48px; display: flex; align-items: center; }
+  details p { margin: 0 0 14px; color: var(--muted); }
+  .cta-wrap { padding: 28px 0 12px; }
+  .cta {
+    display: block;
+    width: 100%;
+    min-height: 54px;
+    padding: 14px 18px;
+    background: var(--purple);
+    color: #fff;
+    text-align: center;
+    text-decoration: none;
+    font-weight: 700;
+    font-size: 1.05rem;
+    border-radius: 14px;
+    line-height: 1.5;
+  }
+  .cta:active { background: var(--plum); }
+  footer { margin-top: 24px; padding-top: 18px; border-top: 1px solid var(--line); font-size: 13px; color: var(--muted); }
+  footer a { color: var(--purple); }
+</style>
+</head>
+<body>
+<main>
+  <header class="hero">
+    <p class="eyebrow">PAWPLAY · 浏览器撸猫</p>
+    <h1>pet the cat<span>在浏览器里撸一只流浪猫</span></h1>
+    <p class="lead">想撸猫，又不想让它变成每天打卡的"第二份工作"？打开浏览器，按住一只猫就行。</p>
+    <p class="facts">免费 · 无需下载 · 无需注册 · 支持手机触屏</p>
+  </header>
+
+  <section>
+    <h2>三步，把猫留在院子里</h2>
+    <ol class="steps">
+      <li>在官方站点播放，游戏在页面里打开，来到院子。</li>
+      <li>按住猫：它会安静下来，显示性格和心情；再给碗里添食、用球逗它。</li>
+      <li>等它愿意留下，给它戴上项圈，就算收养成功。</li>
+    </ol>
+  </section>
+
+  <section>
+    <h2>10 款猫主题小游戏</h2>
+    <p class="note">以下游戏都在官方站玩，这里只列名字和一句玩法。</p>
+    <ol class="games">
+      <li><strong>Flufflings: Pocket Pets</strong><span>在院子里放猫粮、用球逗猫，等它愿意留下后给它戴上项圈收养。</span></li>
+      <li><strong>Morning Meow</strong><span>扮演低多边形的猫，在秋日小屋叫醒人类、潜行捕猎、把东西从架子上推下去。</span></li>
+      <li><strong>Kitten Rescue</strong><span>划过绳子切断它，选对切割顺序，让被困的猫避开危险落地。</span></li>
+      <li><strong>Cat Life Simulator: Devil Cat</strong><span>扮演一只更闹腾的猫，在屋子里到处捣乱、碰倒东西，不用担心后果。</span></li>
+      <li><strong>Kind Shelter - Animal Care and Treatment</strong><span>像兽医和造型师一样照顾猫：清洁、治疗、打扮它。</span></li>
+      <li><strong>Find the Kitten: Spot the Cat</strong><span>在上百幅手绘场景里找出藏起来的猫。</span></li>
+      <li><strong>Cat Sudoku: Brain Meowdoku</strong><span>在彩色区域网格里放猫：每区、每行、每列各一只，猫与猫不能相邻，连斜角也不行。</span></li>
+      <li><strong>Purrfect Match</strong><span>消除类游戏，把猫从棋盘上配对消除，关卡终点是一座收容所。</span></li>
+      <li><strong>Cat Makeover ASMR</strong><span>围绕一只小猫展开的护理循环，节奏舒缓。</span></li>
+      <li><strong>Click Kitty Idle</strong><span>32 秒一局的点击放置游戏，带排行榜。</span></li>
+    </ol>
+  </section>
+
+  <section>
+    <h2>支持与不支持</h2>
+    <div class="support">
+      <div><b>支持：</b>手机触屏。网站和全部 10 款游戏都为触摸设计，用手指代替鼠标点击；全屏按钮可以把画面放大。</div>
+      <div><b>不支持：</b>账号和站方进度保存。PawPlay 没有账号，也不代存你的游戏进度；进度通常留在你自己的浏览器里。</div>
+    </div>
+  </section>
+
+  <section>
+    <h2>常见问题</h2>
+    <details>
+      <summary>这些游戏免费吗？要下载或注册吗？</summary>
+      <p>免费。每款游戏都能在浏览器里直接玩，不需要账号、订阅或安装。游戏由独立工作室制作，部分关卡之间会有广告。</p>
+    </details>
+    <details>
+      <summary>这和"逼真撸猫模拟器"有什么不一样？</summary>
+      <p>这是一个需要你赢得信任的虚拟宠物，不是模拟抚摸毛发。猫会对喂食、被逗和抱起来有反应，不开心就会离开——更像收留一只流浪猫，而不是抚摸一只照片级真实的猫。</p>
+    </details>
+    <details>
+      <summary>手机上能玩吗？</summary>
+      <p>能。网站和全部 10 款游戏都支持触屏，用手指代替鼠标点击；Safari 或 iPhone 上如果游戏打不开，可以用播放器旁的 New tab 按钮在新标签页打开。</p>
+    </details>
+  </section>
+
+  <div class="cta-wrap">
+    <a class="cta" href="https://pawplay.fun/">前往官方站开始撸猫</a>
+  </div>
+
+  <footer>
+    这是一个非官方项目说明页。所有游戏都在官方站 <a href="https://pawplay.fun/">pawplay.fun</a> 上玩。
+  </footer>
+</main>
+</body>
+</html>
